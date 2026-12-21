@@ -28,7 +28,7 @@ The frontend checks this when it opens. If there is no answer, it shows how to s
 
 ```json
 [
-  { "id": 1, "name": "Sanne & Tom Wedding", "date": "2026-11-02", "location": "Istanbul", "guest_count": 89 }
+  { "id": 1, "name": "Sanne & Tom Düğünü", "date": "2026-11-02", "location": "İstanbul", "guest_count": 89 }
 ]
 ```
 
@@ -36,7 +36,7 @@ The frontend checks this when it opens. If there is no answer, it shows how to s
 `POST /api/events` – body (JSON):
 
 ```json
-{ "name": "Graduation 2026", "date": "2026-06-20", "location": "Ankara", "guest_count": 120 }
+{ "name": "Mezuniyet 2026", "date": "2026-06-20", "location": "Ankara", "guest_count": 120 }
 ```
 
 Answer (status code `201`): the new event (in the same format as above, with `id`).
