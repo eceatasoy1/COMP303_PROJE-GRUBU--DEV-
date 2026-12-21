@@ -16,9 +16,9 @@ def _send(method: str, path: str, **kwargs) -> requests.Response:
     try:
         response = requests.request(method, BASE_URL + path, timeout=TIMEOUT, **kwargs)
     except requests.RequestException as err:
-        raise ApiError("Backend'e ulaşılamıyor") from err
+        raise ApiError("Cannot reach the backend") from err
     if not response.ok:
-        raise ApiError(f"Backend hatası ({response.status_code})")
+        raise ApiError(f"Backend error ({response.status_code})")
     return response
 
 
